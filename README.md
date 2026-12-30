@@ -1,10 +1,10 @@
 <p align="center">
-  <a href="https://www.capturekit.dev"><img src="images/banner.png" alt="Website to PDF API by CaptureKit" width="100%"></a>
+  <a href="https://www.capturekit.dev?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=website-to-pdf-api"><img src="images/banner.png" alt="Website to PDF API by CaptureKit" width="100%"></a>
 </p>
 
 # Website to PDF API
 
-[![Discord](https://img.shields.io/badge/Discord-Join%20the%20community-5865F2?logo=discord&logoColor=white)](https://discord.gg/CFj3ph8aHU) [![Get API key](https://img.shields.io/badge/CaptureKit-Get%20an%20API%20key-111827)](https://app.capturekit.dev/register) [![API docs](https://img.shields.io/badge/Docs-API%20reference-0EA5E9)](https://app.capturekit.dev/openapi) [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
+[![Discord](https://img.shields.io/badge/Discord-Join%20the%20community-5865F2?logo=discord&logoColor=white)](https://discord.gg/CFj3ph8aHU) [![Get API key](https://img.shields.io/badge/CaptureKit-Get%20an%20API%20key-111827)](https://app.capturekit.dev/register?utm_source=github&utm_medium=referral&utm_campaign=website-to-pdf-api) [![API docs](https://img.shields.io/badge/Docs-API%20reference-0EA5E9)](https://app.capturekit.dev/openapi) [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 
 Turn any web page into a **PDF** with the CaptureKit capture endpoint (`format=pdf`). The response body is the PDF file.
 
@@ -30,7 +30,7 @@ Use it for invoices and receipts pages, reports, legal archiving or offline read
 
 ## How it works
 
-1. **Create a CaptureKit account** and copy your API key from the [dashboard](https://app.capturekit.dev/register).
+1. **Create a CaptureKit account** and copy your API key from the [dashboard](https://app.capturekit.dev/register?utm_source=github&utm_medium=referral&utm_campaign=website-to-pdf-api).
 2. **Call `https://api.capturekit.dev`** with the header `x-api-key: YOUR_API_KEY`.
 3. **Use the result** in your app — no infrastructure to run.
 
@@ -161,11 +161,11 @@ Ready-to-run examples live in [`examples/`](examples); each reads your key from 
 
 ### How do I authenticate?
 
-Create an account on [CaptureKit](https://app.capturekit.dev/register), copy your API key and send it in the `x-api-key` header of every request to `https://api.capturekit.dev`.
+Create an account on [CaptureKit](https://app.capturekit.dev/register?utm_source=github&utm_medium=referral&utm_campaign=website-to-pdf-api), copy your API key and send it in the `x-api-key` header of every request to `https://api.capturekit.dev`.
 
 ### How much does a request cost?
 
-Credits per call: `/v1/capture` **1**. See [CaptureKit pricing](https://www.capturekit.dev/pricing).
+Credits per call: `/v1/capture` **1**. See [CaptureKit pricing](https://www.capturekit.dev/pricing?utm_source=github&utm_medium=referral&utm_campaign=website-to-pdf-api).
 
 ### What does the API return?
 
@@ -205,17 +205,17 @@ Use CaptureKit from your own language with a typed client:
 
 - 💬 Join the [Discord](https://discord.gg/CFj3ph8aHU) to ask questions and share what you build.
 - 📚 Read the [API reference](https://app.capturekit.dev/openapi).
-- 🔑 [Get your API key](https://app.capturekit.dev/register).
+- 🔑 [Get your API key](https://app.capturekit.dev/register?utm_source=github&utm_medium=referral&utm_campaign=website-to-pdf-api).
 
 ---
 
 <p align="center">
-  <a href="https://www.capturekit.dev">
+  <a href="https://www.capturekit.dev?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=website-to-pdf-api">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="images/logo-dark.svg">
       <img src="images/logo.svg" alt="CaptureKit" height="28">
     </picture>
   </a>
   <br>
-  <sub>Built by <a href="https://www.capturekit.dev">CaptureKit</a>. Examples are released under the MIT license.</sub>
+  <sub>Built by <a href="https://www.capturekit.dev?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=website-to-pdf-api">CaptureKit</a>. Examples are released under the MIT license.</sub>
 </p>
